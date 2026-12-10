@@ -47,7 +47,28 @@ int main (int argc, char *argv[]) {
 
                 break;
             }
-            case 'e':
+            case 'c': {
+                FILE *f = fopen("datei.txt", "r");
+
+                if (f == NULL) {
+                    printf("Datei konnte nicht geoeffnet werden.\n");
+                    break;
+                }
+
+                int nummer = 1;
+
+                while ((fgets(line, sizeof(line), f)) !=NULL) {
+                    
+                    if (nummer == atoi(optarg)) {
+                        line[0] = 'e';
+                    }
+                    nummer++;
+                }
+
+
+
+                break;
+            }
                 
 
 
