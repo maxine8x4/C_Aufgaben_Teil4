@@ -1,0 +1,5 @@
+C putzen
+U kochen
+C testen
+U laufen
+U shoppen
